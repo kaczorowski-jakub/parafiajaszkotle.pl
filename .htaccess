@@ -6,8 +6,12 @@ RewriteEngine On
 # Dawne adresy WordPressa ?p=, ?page_id=, ?cat=
 RewriteCond %{QUERY_STRING} (^|&)p=1384(&|$)
 RewriteRule ^(?:index\.php)?$ posts/0281-advent-retreat-2026.html [R=301,L,NE,QSD]
-RewriteCond %{QUERY_STRING} (^|&)p=9004(&|$)
+RewriteCond %{QUERY_STRING} (^|&)p=9005(&|$)
 RewriteRule ^(?:index\.php)?$ posts/sunday-word.html [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (^|&)p=1386(&|$)
+RewriteRule ^(?:index\.php)?$ posts/0283-announcements-30-11-6-12-2026.html [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (^|&)p=1385(&|$)
+RewriteRule ^(?:index\.php)?$ posts/0282-mass-intentions-30-11-6-12-2026.html [R=301,L,NE,QSD]
 RewriteCond %{QUERY_STRING} (^|&)p=1383(&|$)
 RewriteRule ^(?:index\.php)?$ posts/0280-announcements-23-29-11-2026.html [R=301,L,NE,QSD]
 RewriteCond %{QUERY_STRING} (^|&)p=1382(&|$)
