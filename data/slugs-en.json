@@ -16,7 +16,8 @@
     "1064": "church",
     "1093": "altar-renovation",
     "1192": "confessional-renovation",
-    "1354": "all-saints-2026"
+    "1354": "all-saints-2026",
+    "1390": "st-nicholas-2026"
   },
   "posts": {
     "1": "hello-world",
@@ -50,6 +51,7 @@
     "1282": "mens-siege-2026",
     "1340": "all-saints",
     "1379": "national-independence-day-2026",
-    "1384": "advent-retreat-2026"
+    "1384": "advent-retreat-2026",
+    "1389": "st-nicholas-2026"
   }
 }

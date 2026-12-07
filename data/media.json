@@ -14628,5 +14628,58 @@
    "height": 512,
    "sizes": {}
   }
+ },
+ {
+  "id": 1391,
+  "date": "2026-12-07T12:00:00",
+  "date_gmt": "2026-12-07T11:00:00",
+  "guid": {
+   "rendered": "https://parafiajaszkotle.pl/wp-content/gallery/st-nicholas-2026/st-nicholas-2026-01.jpg"
+  },
+  "modified": "2026-12-07T12:00:00",
+  "modified_gmt": "2026-12-07T11:00:00",
+  "slug": "st-nicholas-2026-01",
+  "status": "inherit",
+  "type": "attachment",
+  "link": "https://parafiajaszkotle.pl/?attachment_id=1391",
+  "title": {
+   "rendered": "st-nicholas-2026-01"
+  },
+  "author": 1,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "ngg_post_thumbnail": 0
+  },
+  "class_list": [
+   "post-1391",
+   "attachment",
+   "type-attachment",
+   "status-inherit",
+   "hentry"
+  ],
+  "description": {
+   "rendered": ""
+  },
+  "caption": {
+   "rendered": ""
+  },
+  "alt_text": "Święty Mikołaj wśród dzieci w kościele parafialnym",
+  "media_type": "image",
+  "mime_type": "image/jpeg",
+  "media_details": {
+   "width": 2048,
+   "height": 1536,
+   "file": "st-nicholas-2026/st-nicholas-2026-01.jpg",
+   "filesize": 451395,
+   "sizes": {}
+  },
+  "source_url": "https://parafiajaszkotle.pl/wp-content/gallery/st-nicholas-2026/st-nicholas-2026-01.jpg",
+  "filename": "st-nicholas-2026-01.jpg",
+  "filesize": 451395,
+  "post": 1389,
+  "_links": {}
  }
 ]
