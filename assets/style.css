@@ -15,3 +15,5 @@
 .gallery-year{border:1px solid var(--line);border-radius:3px;background:#fff;margin:0 0 14px}.gallery-year>summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;padding:12px 18px;font-family:var(--serif);font-size:1.35rem;color:var(--green)}.gallery-year>summary::-webkit-details-marker{display:none}.gallery-year>summary::after{content:"+";font-family:var(--sans);font-size:1.2rem;color:#9b844f}.gallery-year[open]>summary::after{content:"\2212"}.gallery-year .gallery-tiles{margin:0;padding:0 18px 18px}.prose details.gallery-year{padding:0}
 
 @media(max-width:540px){.link-tile-icon,.link-tile img{width:80px;height:80px;max-width:80px;max-height:80px;margin-top:16px}}
+
+a.community-tile-link{cursor:pointer}a.community-tile-link:hover{box-shadow:0 5px 20px #173e360c}

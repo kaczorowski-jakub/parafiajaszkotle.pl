@@ -34762,7 +34762,7 @@
   "featured_media": 336,
   "comment_status": "closed",
   "ping_status": "closed",
-  "sticky": true,
+  "sticky": false,
   "template": "",
   "format": "standard",
   "meta": {},
@@ -34942,45 +34942,6 @@
   "sticky": false
  },
  {
-  "id": 9006,
-  "date": "2026-12-13T08:00:00",
-  "date_gmt": "2026-12-13T08:00:00",
-  "guid": {
-   "rendered": "https://parafiajaszkotle.pl/?p=9006"
-  },
-  "modified": "2026-12-13T08:00:00",
-  "modified_gmt": "2026-12-13T08:00:00",
-  "slug": "slowo-na-niedziele-13-12-2026",
-  "status": "publish",
-  "type": "post",
-  "link": "https://parafiajaszkotle.pl/?p=9006",
-  "title": {
-   "rendered": "Słowo na niedzielę — 13.12.2026"
-  },
-  "content": {
-   "rendered": "<p><strong>III Niedziela Adwentu</strong> · 13 grudnia 2026</p>\n\n<h2>Pierwsze czytanie</h2>\n<p><em>Iz 61, 1-2a. 10-11</em></p>\n<p><strong>Ogromnie się weselę w Panu</strong></p>\n<p>Czytanie z Księgi proroka Izajasza</p>\n<p>Duch Pana Boga nade mną, bo Pan mnie namaścił. Posłał mnie, abym głosił dobrą nowinę ubogim, bym opatrywał rany serc złamanych, żebym zapowiadał wyzwolenie jeńcom i więźniom swobodę; abym obwieszczał rok łaski Pańskiej.</p>\n<p>«Ogromnie się weselę w Panu, dusza moja raduje się w Bogu moim, bo mnie przyodział w szaty zbawienia, okrył mnie płaszczem sprawiedliwości, jak oblubieńca, który wkłada zawój, jak oblubienicę strojną w swe klejnoty. Zaiste, jak ziemia wydaje swe plony, jak ogród rozplenia swe zasiewy, tak Pan Bóg sprawi, że się rozpleni sprawiedliwość i chwała wobec wszystkich narodów».</p>\n<p>Oto słowo Boże.</p>\n\n<h2>Psalm responsoryjny</h2>\n<p><em>Łk 1, 46b-48. 49-50. 53-54</em></p>\n<p><strong>Refren:</strong> Raduj się, duszo, w Bogu, Zbawcy moim.</p>\n<p>Wielbi dusza moja Pana * i raduje się duch mój w Bogu, zbawicielu moim.<br>Bo wejrzał na uniżenie swojej Służebnicy. * Oto bowiem odtąd błogosławić mnie będą wszystkie pokolenia.</p>\n<p><em>Refren.</em></p>\n<p>Gdyż wielkie rzeczy uczynił mi Wszechmocny, * a Jego imię jest święte.<br>Jego miłosierdzie z pokolenia na pokolenie * nad tymi, którzy się Go boją.</p>\n<p><em>Refren.</em></p>\n<p>Głodnych nasycił dobrami, * a bogatych z niczym odprawił.<br>Ujął się za swoim sługą, Izraelem, * pomny na swe miłosierdzie.</p>\n<p><em>Refren.</em></p>\n\n<h2>Drugie czytanie</h2>\n<p><em>1 Tes 5, 16-24</em></p>\n<p><strong>Przygotujcie duszę i ciało na przyjście Pana</strong></p>\n<p>Czytanie z Pierwszego Listu Świętego Pawła Apostoła do Tesaloniczan</p>\n<p>Bracia:</p>\n<p>Zawsze się radujcie, nieustannie się módlcie. W każdym położeniu dziękujcie, taka jest bowiem wola Boża w Jezusie Chrystusie względem was. Ducha nie gaście, proroctwa nie lekceważcie. Wszystko badajcie, a co szlachetne – zachowujcie. Unikajcie wszelkiego rodzaju zła.</p>\n<p>Sam zaś Bóg pokoju niech uświęca was całych, aby nietknięty duch wasz, dusza i ciało bez zarzutu zachowały się na przyjście Pana naszego, Jezusa Chrystusa. Wierny jest Ten, który was wzywa: On też tego dokona.</p>\n<p>Oto słowo Boże.</p>\n\n<h2>Śpiew przed Ewangelią</h2>\n<p><em>Iz 61, 1</em></p>\n<p><strong>Aklamacja:</strong> Alleluja, alleluja, alleluja.</p>\n<p>Duch Pański nade mną, posłał mnie, abym głosił dobrą nowinę ubogim.</p>\n<p><strong>Aklamacja:</strong> Alleluja, alleluja, alleluja.</p>\n\n<h2>Ewangelia</h2>\n<p><em>J 1, 6-8. 19-28</em></p>\n<p><strong>Świadectwo Jana Chrzciciela o Chrystusie</strong></p>\n<p>Słowa Ewangelii według Świętego Jana</p>\n<p>Pojawił się człowiek posłany przez Boga – Jan mu było na imię. Przyszedł on na świadectwo, aby zaświadczyć o światłości, by wszyscy uwierzyli przez niego. Nie był on światłością, lecz został posłany, aby zaświadczyć o światłości.</p>\n<p>Takie jest świadectwo Jana. Gdy Żydzi wysłali do niego z Jerozolimy kapłanów i lewitów z zapytaniem: «Kto ty jesteś?», on wyznał, a nie zaprzeczył, oświadczając: «Ja nie jestem Mesjaszem».</p>\n<p>Zapytali go: «Cóż zatem? Czy jesteś Eliaszem?» Odrzekł: «Nie jestem». «Czy ty jesteś prorokiem?» Odparł: «Nie». Powiedzieli mu więc: «Kim jesteś, abyśmy mogli dać odpowiedź tym, którzy nas wysłali? Co mówisz sam o sobie?»</p>\n<p>Powiedział: «Jam głos wołającego na pustyni: Prostujcie drogę Pańską, jak rzekł prorok Izajasz». A wysłannicy byli spośród faryzeuszów. i zaczęli go pytać, mówiąc do niego: «Czemu zatem chrzcisz, skoro nie jesteś ani Mesjaszem, ani Eliaszem, ani prorokiem?» Jan im tak odpowiedział: «Ja chrzczę wodą. Pośród was stoi Ten, którego wy nie znacie, który po mnie idzie, a któremu ja nie jestem godzien odwiązać rzemyka u Jego sandała».</p>\n<p>Działo się to w Betanii, po drugiej stronie Jordanu, gdzie Jan udzielał chrztu.</p>\n<p>Oto słowo Pańskie.</p>\n",
-   "protected": false
-  },
-  "excerpt": {
-   "rendered": "Czytania, psalm i Ewangelia na III Niedzielę Adwentu — 13 grudnia 2026.",
-   "protected": false
-  },
-  "author": 1,
-  "featured_media": 415,
-  "comment_status": "closed",
-  "ping_status": "closed",
-  "template": "",
-  "format": "standard",
-  "meta": {},
-  "categories": [
-   11
-  ],
-  "tags": [],
-  "class_list": [],
-  "_links": {},
-  "sticky": false
- },
- {
   "id": 1389,
   "date": "2026-12-07T12:00:00",
   "date_gmt": "2026-12-07T11:00:00",
@@ -35021,5 +34982,212 @@
   "tags": [],
   "class_list": [],
   "_links": {}
+ },
+ {
+  "id": 1392,
+  "date": "2026-12-14T09:30:00",
+  "date_gmt": "2026-12-14T09:30:00",
+  "guid": {
+   "rendered": "https://parafiajaszkotle.pl/?p=1392"
+  },
+  "modified": "2026-12-14T09:30:00",
+  "modified_gmt": "2026-12-14T09:30:00",
+  "slug": "intencje-14-20-12-2026",
+  "status": "publish",
+  "type": "post",
+  "link": "https://parafiajaszkotle.pl/?p=1392",
+  "title": {
+   "rendered": "Intencje 14 &#8211; 20.12.2026"
+  },
+  "content": {
+   "rendered": "<p class=\"wp-block-paragraph\" style=\"font-size:28px\">Jaszkotle</p>\n\n<figure class=\"wp-block-table is-style-stripes\"><table><thead><tr><th>Data</th><th class=\"has-text-align-center\" data-align=\"center\">Godzina</th><th>Intencja</th></tr></thead><tbody><tr><td>14.12 pn.</td><td class=\"has-text-align-center\" data-align=\"center\">07:00</td><td>W int. Barbary o zdrowie duszy i ciała</td></tr><tr><td>15.12 wt.</td><td class=\"has-text-align-center\" data-align=\"center\">18:00</td><td>✞ Herbert RUCZKIN (od Mariana z żoną ze Starego Sącza)</td></tr><tr><td>16.12 śr.</td><td class=\"has-text-align-center\" data-align=\"center\">18:00</td><td>✞✞ Katarzyna, Emil KLIMINTOWICZ</td></tr><tr><td>17.12 cz.</td><td class=\"has-text-align-center\" data-align=\"center\">07:00</td><td>✞ Stanisława DEPOWSKA (od wnuka Łukasza z rodziną)</td></tr><tr><td>18.12 pt.</td><td class=\"has-text-align-center\" data-align=\"center\">18:00</td><td>W int. Rodzin Szensztackich</td></tr><tr><td>19.12 sb.</td><td class=\"has-text-align-center\" data-align=\"center\">18:00</td><td>✞ Krystyna PATYNOWSKA (3 r. śm.)<br>✞ Tadeusz CHYDZIŃSKI (21 r. śm.)</td></tr><tr><td>20.12 nd.</td><td class=\"has-text-align-center\" data-align=\"center\">08:00</td><td>1. ✞✞ Katarzyna, Emilia, Teodor ANTOSZ,<br>✞✞ z rodziny KACZOR<br>2. ✞ Sławomir DROŻDŻ (37 r. śm.)</td></tr><tr><td>20.12 nd.</td><td class=\"has-text-align-center\" data-align=\"center\">11:30</td><td>1. ✞✞ Wanda, Włodzimierz SZUL<br>2. ✞✞ Jadwiga, Franciszek PŁACHTA,<br>✞ Krystyna ŁYDZIŃSKA</td></tr><tr><td>20.12 nd.</td><td class=\"has-text-align-center\" data-align=\"center\">17:00</td><td>✞✞ Genowefa, Michał MELKA,<br>✞✞ Maria, Józef HONC</td></tr></tbody></table></figure>\n\n<hr class=\"wp-block-separator has-alpha-channel-opacity\"/>\n\n<p class=\"wp-block-paragraph\" style=\"font-size:28px\">Sadków</p>\n\n<figure class=\"wp-block-table is-style-stripes\"><table><thead><tr><th>Data</th><th class=\"has-text-align-center\" data-align=\"center\">Godzina</th><th>Intencja</th></tr></thead><tbody><tr><td>19.12 sb.</td><td class=\"has-text-align-center\" data-align=\"center\">17:00</td><td>W int. Ireny TARNOWICZ z okazji urodzin</td></tr><tr><td>20.12 nd.</td><td class=\"has-text-align-center\" data-align=\"center\">09:30</td><td>1. ✞ Wacława LATAŃSKA<br>2. W int. Krzysztofa, Oskara, Konrada, Ludwika ŚMIELAKÓW z okazji urodzin</td></tr></tbody></table></figure>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>Intencje mszalne w kościele w Jaszkotlu oraz w Sadkowie</p>\n",
+   "protected": false
+  },
+  "author": 1,
+  "featured_media": 136,
+  "comment_status": "open",
+  "ping_status": "open",
+  "template": "",
+  "format": "standard",
+  "meta": {
+   "ngg_post_thumbnail": 0,
+   "footnotes": ""
+  },
+  "categories": [
+   7
+  ],
+  "tags": [],
+  "class_list": [],
+  "_links": {},
+  "sticky": false
+ },
+ {
+  "id": 1393,
+  "date": "2026-12-14T09:35:00",
+  "date_gmt": "2026-12-14T09:35:00",
+  "guid": {
+   "rendered": "https://parafiajaszkotle.pl/?p=1393"
+  },
+  "modified": "2026-12-14T09:35:00",
+  "modified_gmt": "2026-12-14T09:35:00",
+  "slug": "ogloszenia-14-20-12-2026",
+  "status": "publish",
+  "type": "post",
+  "link": "https://parafiajaszkotle.pl/?p=1393",
+  "title": {
+   "rendered": "Ogłoszenia 14.12 &#8211; 20.12.2026"
+  },
+  "content": {
+   "rendered": "<figure class=\"wp-block-table is-style-stripes\"><table><tbody><tr><td>1</td><td class=\"has-text-align-left\" data-align=\"left\">W niedzielę, 20 grudnia, przypada <strong>IV Niedziela Adwentu</strong>.</td></tr><tr><td>2</td><td class=\"has-text-align-left\" data-align=\"left\">Intencje mszalne <a href=\"https://parafiajaszkotle.pl/?p=1392\">tutaj</a></td></tr><tr><td>3</td><td class=\"has-text-align-left\" data-align=\"left\">We wtorek, po Mszy Św. wieczornej – nabożeństwo do MB Wspomożycielki Wiernych.</td></tr><tr><td>4</td><td class=\"has-text-align-left\" data-align=\"left\">Związek małżeński mają zamiar zawrzeć:<br>&#8211; Paweł NOWAK i Anna ŚWITKA (zapowiedź 3)<br>&#8211; Michał SOWIŃSKI i Paulina SOWIŃSKA (zapowiedź 2)</td></tr><tr><td>5</td><td class=\"has-text-align-left\" data-align=\"left\">Roraty w Adwencie z udziałem dzieci – w środy i piątki o godz. 18.00.</td></tr><tr><td>6</td><td class=\"has-text-align-left\" data-align=\"left\">Odwiedziny chorych odbędą się bezpośrednio przed świętami Bożego Narodzenia. Dokładny termin zostanie podany wkrótce.</td></tr><tr><td>7</td><td class=\"has-text-align-left\" data-align=\"left\">W zakrystii są jeszcze dostępne świece „Caritas” i opłatki na nasze wigilijne stoły.</td></tr><tr><td>8</td><td class=\"has-text-align-left\" data-align=\"left\">Proszę mieszkańców Pietrzykowic o przygotowanie dekoracji świątecznych w naszym kościele.</td></tr></tbody></table></figure>\n\n<hr class=\"wp-block-separator has-alpha-channel-opacity\"/>\n\n<figure class=\"wp-block-table is-style-stripes\"><table><tbody><tr><td>1</td><td class=\"has-text-align-left\" data-align=\"left\">Dziękuję wszystkim osobom, które przygotowały świątynię na dzisiejszą Liturgię w ubiegłym tygodniu.</td></tr><tr><td>2</td><td class=\"has-text-align-left\" data-align=\"left\">Proszę, by o porządek w naszym kościele zechcieli zatroszczyć się:<br>&#8211; pp. Magdalena, Marcin JERZYK (Gądów)<br>&#8211; pp. Halina, Stanisław MATKOWSCY (Gądów)<br>&#8211; pp. Teresa, Grzegorz MATKOWSCY (Gądów)<br>&#8211; pp. Małgorzata KAWKA, Franciszek WIATER (Gądów)</td></tr><tr><td>3</td><td class=\"has-text-align-left\" data-align=\"left\">Bardzo dziękuję za modlitwę i wszelkie zaangażowanie na rzecz naszej wspólnoty parafialnej.</td></tr></tbody></table></figure>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>Ogłoszenia parafialne</p>\n",
+   "protected": false
+  },
+  "author": 1,
+  "featured_media": 117,
+  "comment_status": "open",
+  "ping_status": "open",
+  "template": "",
+  "format": "standard",
+  "meta": {
+   "ngg_post_thumbnail": 0,
+   "footnotes": ""
+  },
+  "categories": [
+   6
+  ],
+  "tags": [],
+  "class_list": [],
+  "_links": {},
+  "sticky": false
+ },
+ {
+  "id": 1394,
+  "date": "2026-12-21T09:30:00",
+  "date_gmt": "2026-12-21T09:30:00",
+  "guid": {
+   "rendered": "https://parafiajaszkotle.pl/?p=1394"
+  },
+  "modified": "2026-12-21T09:30:00",
+  "modified_gmt": "2026-12-21T09:30:00",
+  "slug": "intencje-21-27-12-2026",
+  "status": "publish",
+  "type": "post",
+  "link": "https://parafiajaszkotle.pl/?p=1394",
+  "title": {
+   "rendered": "Intencje 21 &#8211; 27.12.2026"
+  },
+  "content": {
+   "rendered": "<p class=\"wp-block-paragraph\" style=\"font-size:28px\">Jaszkotle</p>\n\n<figure class=\"wp-block-table is-style-stripes\"><table><thead><tr><th>Data</th><th class=\"has-text-align-center\" data-align=\"center\">Godzina</th><th>Intencja</th></tr></thead><tbody><tr><td>21.12 pn.</td><td class=\"has-text-align-center\" data-align=\"center\">07:00</td><td>✞ Herbert RUCZKIN (od Kamila ze Starego Sącza)</td></tr><tr><td>22.12 wt.</td><td class=\"has-text-align-center\" data-align=\"center\">18:00</td><td>W int. Jasia ILNICKIEGO (3 r. urodzin)</td></tr><tr><td>23.12 śr.</td><td class=\"has-text-align-center\" data-align=\"center\">18:00</td><td>W int. Grupy modlitwy św. O. Pio</td></tr><tr><td>24.12 cz.</td><td class=\"has-text-align-center\" data-align=\"center\">07:00</td><td>W int. Janiny i Jana KIJANKA (16 r. ślubu)</td></tr><tr><td>24.12 cz.<br>Pasterka</td><td class=\"has-text-align-center\" data-align=\"center\">20:00</td><td>1. W int. Dzieci naszej parafii<br>2. W int. Panu Bogu wiadomej</td></tr><tr><td>24.12 cz.<br>Pasterka</td><td class=\"has-text-align-center\" data-align=\"center\">00:00</td><td>✞✞ Julia, Michał MATKOWSCY,<br>✞ Franciszek HADRYSIAK</td></tr><tr><td>25.12 pt.<br>Boże Narodzenie</td><td class=\"has-text-align-center\" data-align=\"center\">11:30</td><td>1. W int. Huberta (15 r. urodzin)<br>2. W int. Lary (5 r. urodzin) i Leosia (1 r. urodzin)</td></tr><tr><td>25.12 pt.<br>Boże Narodzenie</td><td class=\"has-text-align-center\" data-align=\"center\">17:00</td><td>✞ Stanisława DEPOWSKA (od wnuka Pawła z rodziną)</td></tr><tr><td>26.12 sb.</td><td class=\"has-text-align-center\" data-align=\"center\">08:00</td><td>✞✞ Jan, Antonina KOMARNICCY,<br>✞ Julia MATKOWSKA, ✞ Emil OSOWSKI</td></tr><tr><td>26.12 sb.</td><td class=\"has-text-align-center\" data-align=\"center\">11:30</td><td>W int. Rodzin: PETRUS, ŁUKASIK i KASPROWICZ<br>o zdrowie i Boże błog.</td></tr><tr><td>26.12 sb.</td><td class=\"has-text-align-center\" data-align=\"center\">17:00</td><td>✞ Wanda GNIAZDOWSKA (od Ani i Jarka)</td></tr><tr><td>27.12 nd.</td><td class=\"has-text-align-center\" data-align=\"center\">08:00</td><td>W int. Michała KOZICZAKA o łaskę zdrowia</td></tr><tr><td>27.12 nd.</td><td class=\"has-text-align-center\" data-align=\"center\">11:30</td><td>W int. Marceliny PIEKARCZYK (9 r. urodzin)</td></tr><tr><td>27.12 nd.</td><td class=\"has-text-align-center\" data-align=\"center\">17:00</td><td>W int. Dawida GUSZPITA z okazji urodzin, w int. całej rodziny</td></tr></tbody></table></figure>\n\n<hr class=\"wp-block-separator has-alpha-channel-opacity\"/>\n\n<p class=\"wp-block-paragraph\" style=\"font-size:28px\">Sadków</p>\n\n<figure class=\"wp-block-table is-style-stripes\"><table><thead><tr><th>Data</th><th class=\"has-text-align-center\" data-align=\"center\">Godzina</th><th>Intencja</th></tr></thead><tbody><tr><td>24.12 cz.<br>Pasterka</td><td class=\"has-text-align-center\" data-align=\"center\">22:00</td><td>W int. Marioli i Zenona RACZYŃSKICH (45 r. ślubu)</td></tr><tr><td>25.12 pt.<br>Boże Narodzenie</td><td class=\"has-text-align-center\" data-align=\"center\">09:30</td><td>1. ✞✞ Eleonora, Michał NOWOSIELSCY,<br>✞✞ Jacek, Aleksandra NOWOSIELSCY<br>✞✞ Aleksander, Maria RYMANOWSCY<br>2. ✞✞ Katarzyna, Franciszek, ✞✞ z rodzin: DOMORECKICH i DUKIEWICZ, ✞ Antonina</td></tr><tr><td>26.12 sb.</td><td class=\"has-text-align-center\" data-align=\"center\">09:30</td><td>W int. Barbary i Jana SKRĘTKOWICZ (53 r. ślubu)</td></tr><tr><td>27.12 nd.</td><td class=\"has-text-align-center\" data-align=\"center\">09:30</td><td>1. W int. Katarzyny i Rafała ZAŁUSKICH (35 r. ślubu)<br>2. W int. Róży św. Rodziny i za ✞✞ członkinie</td></tr></tbody></table></figure>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>Intencje mszalne w kościele w Jaszkotlu oraz w Sadkowie</p>\n",
+   "protected": false
+  },
+  "author": 1,
+  "featured_media": 136,
+  "comment_status": "open",
+  "ping_status": "open",
+  "template": "",
+  "format": "standard",
+  "meta": {
+   "ngg_post_thumbnail": 0,
+   "footnotes": ""
+  },
+  "categories": [
+   7
+  ],
+  "tags": [],
+  "class_list": [],
+  "_links": {},
+  "sticky": false
+ },
+ {
+  "id": 1395,
+  "date": "2026-12-21T09:35:00",
+  "date_gmt": "2026-12-21T09:35:00",
+  "guid": {
+   "rendered": "https://parafiajaszkotle.pl/?p=1395"
+  },
+  "modified": "2026-12-21T09:35:00",
+  "modified_gmt": "2026-12-21T09:35:00",
+  "slug": "ogloszenia-21-27-12-2026",
+  "status": "publish",
+  "type": "post",
+  "link": "https://parafiajaszkotle.pl/?p=1395",
+  "title": {
+   "rendered": "Ogłoszenia 21.12 &#8211; 27.12.2026"
+  },
+  "content": {
+   "rendered": "<figure class=\"wp-block-table is-style-stripes\"><table><tbody><tr><td>1</td><td class=\"has-text-align-left\" data-align=\"left\">W niedzielę, 27 grudnia, przypada <strong>Święto Świętej Rodziny: Jezusa, Maryi i Józefa</strong>.</td></tr><tr><td>2</td><td class=\"has-text-align-left\" data-align=\"left\">Intencje mszalne <a href=\"https://parafiajaszkotle.pl/?p=1394\">tutaj</a></td></tr><tr><td>3</td><td class=\"has-text-align-left\" data-align=\"left\">We wtorek, po Mszy Św. wieczornej – nabożeństwo do MB Wspomożycielki Wiernych.</td></tr><tr><td>4</td><td class=\"has-text-align-left\" data-align=\"left\">Związek małżeński mają zamiar zawrzeć:<br>&#8211; Michał SOWIŃSKI i Paulina SOWIŃSKA (zapowiedź 3)</td></tr><tr><td>5</td><td class=\"has-text-align-left\" data-align=\"left\">Roraty w Adwencie z udziałem dzieci – w środy i piątki o godz. 18.00.</td></tr><tr><td>6</td><td class=\"has-text-align-left\" data-align=\"left\">Okazja do spowiedzi św.:<br>&#8211; 21 grudnia (poniedziałek) godz. 6.30-7.00<br>&#8211; 22 grudnia (wtorek) godz. 17.30-18.00<br>&#8211; 23 grudnia (środa) godz. 17.20-18.00<br>&#8211; 24 grudnia (czwartek) godz. 6.30-7.00.</td></tr><tr><td>7</td><td class=\"has-text-align-left\" data-align=\"left\">Pasterki w dniu 24 grudnia:<br>&#8211; Jaszkotle: 20.00 i 0.00<br>&#8211; Sadków: 22.00</td></tr><tr><td>8</td><td class=\"has-text-align-left\" data-align=\"left\">Msze św. w Uroczystość Bożego Narodzenia (25 grudnia):<br>&#8211; Jaszkotle: 11.30 i 17.00 (w tym dniu nie ma Mszy św. o godz. 8.00)<br>&#8211; Sadków: 9.30</td></tr><tr><td>9</td><td class=\"has-text-align-left\" data-align=\"left\">Msze św. w dniu 26 grudnia (sobota):<br>&#8211; Jaszkotle: 8.00, 11.30 i 17.00<br>&#8211; Sadków: 9.30<br>W tym dniu ofiary składane na tacę są przeznaczone na Wrocławskie Seminarium Duchowne i Papieski Wydział Teologiczny. Bóg zapłać.</td></tr><tr><td>10</td><td class=\"has-text-align-left\" data-align=\"left\">Odwiedziny chorych odbędą się w poniedziałek, 21 grudnia, od godz. 8.00.</td></tr><tr><td>11</td><td class=\"has-text-align-left\" data-align=\"left\">W zakrystii są jeszcze dostępne świece „Caritas” i opłatki na nasze wigilijne stoły.</td></tr><tr><td>12</td><td class=\"has-text-align-left\" data-align=\"left\">Bardzo dziękuję mieszkańcom Pietrzykowic za przygotowanie dekoracji świątecznych w naszym kościele.</td></tr></tbody></table></figure>\n\n<hr class=\"wp-block-separator has-alpha-channel-opacity\"/>\n\n<figure class=\"wp-block-table is-style-stripes\"><table><tbody><tr><td>1</td><td class=\"has-text-align-left\" data-align=\"left\">Dziękuję wszystkim osobom, które przygotowały świątynię na dzisiejszą Liturgię w ubiegłym tygodniu.</td></tr><tr><td>2</td><td class=\"has-text-align-left\" data-align=\"left\">Proszę, by o porządek w naszym kościele zechcieli zatroszczyć się:<br>&#8211; Mieszkańcy Pietrzykowic (w środę).</td></tr><tr><td>3</td><td class=\"has-text-align-left\" data-align=\"left\">Bardzo dziękuję za modlitwę i wszelkie zaangażowanie na rzecz naszej wspólnoty parafialnej.</td></tr></tbody></table></figure>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>Ogłoszenia parafialne</p>\n",
+   "protected": false
+  },
+  "author": 1,
+  "featured_media": 117,
+  "comment_status": "open",
+  "ping_status": "open",
+  "template": "",
+  "format": "standard",
+  "meta": {
+   "ngg_post_thumbnail": 0,
+   "footnotes": ""
+  },
+  "categories": [
+   6
+  ],
+  "tags": [],
+  "class_list": [],
+  "_links": {},
+  "sticky": false
+ },
+ {
+  "id": 9010,
+  "date": "2026-12-27T08:00:00",
+  "date_gmt": "2026-12-27T08:00:00",
+  "guid": {
+   "rendered": "https://parafiajaszkotle.pl/?p=9010"
+  },
+  "modified": "2026-12-27T08:00:00",
+  "modified_gmt": "2026-12-27T08:00:00",
+  "slug": "slowo-na-niedziele-27-12-2026",
+  "status": "publish",
+  "type": "post",
+  "link": "https://parafiajaszkotle.pl/?p=9010",
+  "title": {
+   "rendered": "Słowo na niedzielę — 27.12.2026"
+  },
+  "content": {
+   "rendered": "<p><strong>Święto Świętej Rodziny: Jezusa, Maryi i Józefa</strong> · 27 grudnia 2026</p>\n\n<h2>Pierwsze czytanie</h2>\n<p><em>Rdz 15, 1-6; 21, 1-3</em></p>\n<p><strong>Obietnica potomstwa</strong></p>\n<p>Czytanie z Księgi Rodzaju</p>\n<p>Pan tak powiedział do Abrama podczas widzenia: «Nie obawiaj się, Abramie, bo Ja jestem twoim obrońcą; nagroda twoja będzie sowita».</p>\n<p>Abram rzekł: «O Panie, mój Boże, na cóż mi ona, skoro zbliżam się do kresu mego życia, nie mając potomka; przyszłym zaś spadkobiercą mojej majętności jest Damasceńczyk Eliezer». I mówił: «Ponieważ nie dałeś mi potomka, ten właśnie, zrodzony u mnie sługa mój, zostanie moim spadkobiercą».</p>\n<p>Ale oto usłyszał słowa: «Nie on będzie twoim spadkobiercą, lecz ten po tobie dziedziczyć będzie, który od ciebie będzie pochodził».</p>\n<p>I poleciwszy Abramowi wyjść z namiotu, rzekł: «Spójrz na niebo i policz gwiazdy, jeśli zdołasz to uczynić»; potem dodał: «Tak liczne będzie twoje potomstwo». Abram uwierzył i Pan poczytał mu to za zasługę.</p>\n<p>Pan okazał Sarze łaskawość, jak to obiecał, i uczynił jej to, co zapowiedział. Sara stała się brzemienną i urodziła sędziwemu Abrahamowi syna w tym właśnie czasie, jaki Bóg wyznaczył. Abraham dał swemu synowi, który mu się urodził, a którego mu zrodziła Sara, imię Izaak.</p>\n<p>Oto słowo Boże.</p>\n\n<h2>Psalm responsoryjny</h2>\n<p><em>Ps 105 (104), 1-2. 3-4. 5-6. 8-9 (R.: por. 8a)</em></p>\n<p><strong>Refren:</strong> Pan Bóg pamięta o swoim przymierzu.</p>\n<p>Sławcie Pana, wzywajcie Jego imienia, *<br>głoście Jego dzieła wśród narodów.<br>Śpiewajcie i grajcie Mu psalmy, *<br>rozgłaszajcie wszystkie Jego cuda.</p>\n<p><em>Refren.</em></p>\n<p>Szczyćcie się Jego świętym imieniem, *<br>niech się weseli serce szukających Pana.<br>Rozmyślajcie o Panu i Jego potędze, *<br>zawsze szukajcie Jego oblicza.</p>\n<p><em>Refren.</em></p>\n<p>Pamiętajcie o cudach, które on uczynił, *<br>o Jego znakach, o wyrokach ust Jego.<br>Potomkowie Abrahama, słudzy Jego, *<br>synowie Jakuba, Jego wybrańcy.</p>\n<p><em>Refren.</em></p>\n<p>Na wieki pamięta o swoim przymierzu, *<br>obietnicy danej tysiącu pokoleń,<br>o przymierzu, które zawarł z Abrahamem, *<br>przysiędze danej Izaakowi.</p>\n<p><em>Refren.</em></p>\n\n<h2>Drugie czytanie</h2>\n<p><em>Hbr 11, 8. 11-12. 17-19</em></p>\n<p><strong>Wiara Abrahama, Sary i Izaaka</strong></p>\n<p>Czytanie z Listu do Hebrajczyków</p>\n<p>Bracia:<br>Dzięki wierze ten, którego nazwano Abrahamem, usłuchał wezwania, by wyruszyć do ziemi, którą miał objąć w posiadanie. Wyszedł, nie wiedząc, dokąd idzie.</p>\n<p>Dzięki wierze także i sama Sara, mimo podeszłego wieku, otrzymała moc poczęcia. Uznała bowiem za godnego wiary Tego, który udzielił obietnicy. Przeto z człowieka jednego, i to już niemal obumarłego, powstało potomstwo tak liczne jak gwiazdy na niebie, jak niezliczone ziarnka piasku na wybrzeżu morza.</p>\n<p>Dzięki wierze Abraham, wystawiony na próbę, ofiarował Izaaka, i to jedynego syna składał na ofiarę, on, który otrzymał obietnicę, któremu powiedziane było: «z Izaaka będzie dla ciebie potomstwo». Pomyślał bowiem, iż Bóg mocen jest wskrzesić także umarłych, i dlatego odzyskał go, na podobieństwo śmierci i zmartwychwstania Chrystusa.</p>\n<p>Oto słowo Boże.</p>\n\n<h2>Śpiew przed Ewangelią</h2>\n<p><em>Por. Hbr 1, 1-2a</em></p>\n<p><strong>Aklamacja:</strong> Alleluja, alleluja, alleluja.</p>\n<p>Wielokrotnie przemawiał niegdyś Bóg do ojców przez proroków,<br>a w tych ostatecznych dniach przemówił do nas przez Syna.</p>\n<p><strong>Aklamacja:</strong> Alleluja, alleluja, alleluja.</p>\n\n<h2>Ewangelia</h2>\n<p><em>Łk 2, 22-40</em></p>\n<p><strong>Dziecię rosło, napełniając się mądrością</strong></p>\n<p>Słowa Ewangelii według Świętego Łukasza</p>\n<p>Gdy upłynęły dni ich oczyszczenia według Prawa Mojżeszowego, Rodzice przynieśli Jezusa do Jerozolimy, aby przedstawić Go Panu. Tak bowiem jest napisane w Prawie Pańskim: «Każde pierworodne dziecko płci męskiej będzie poświęcone Panu». Mieli również złożyć w ofierze parę synogarlic albo dwa młode gołębie, zgodnie z przepisem Prawa Pańskiego.</p>\n<p>A żył w Jeruzalem człowiek imieniem Symeon. Był to człowiek sprawiedliwy i pobożny, wyczekujący pociechy Izraela; a Duch Święty spoczywał na nim. Jemu Duch Święty objawił, że nie ujrzy śmierci, aż zobaczy Mesjasza Pańskiego. Z natchnienia więc Ducha przyszedł do świątyni.</p>\n<p>A gdy Rodzice wnosili dzieciątko Jezus, aby postąpić z Nim według zwyczaju Prawa, on wziął Je w objęcia, błogosławił Boga i mówił: «Teraz, o Władco, pozwalasz odejść słudze Twemu w pokoju, według Twojego słowa. Bo moje oczy ujrzały Twoje zbawienie, które przygotowałeś wobec wszystkich narodów: światło na oświecenie pogan i chwałę ludu Twego, Izraela».</p>\n<p>A Jego ojciec i Matka dziwili się temu, co o Nim mówiono. Symeon zaś błogosławił ich i rzekł do Maryi, Matki Jego: «Oto Ten przeznaczony jest na upadek i na powstanie wielu w Izraelu, i na znak, któremu sprzeciwiać się będą – a Twoją duszę miecz przeniknie – aby na jaw wyszły zamysły serc wielu».</p>\n<p>Była tam również prorokini Anna, córka Fanuela z pokolenia Asera, bardzo podeszła w latach. Od swego panieństwa siedem lat żyła z mężem i pozostała wdową.</p>\n<p>Liczyła już sobie osiemdziesiąt cztery lata. Nie rozstawała się ze świątynią, służąc Bogu w postach i modlitwach dniem i nocą. Przyszedłszy w tej właśnie chwili, sławiła Boga i mówiła o Nim wszystkim, którzy oczekiwali wyzwolenia Jeruzalem.</p>\n<p>A gdy wypełnili wszystko według Prawa Pańskiego, wrócili do Galilei, do swego miasta – Nazaretu. Dziecię zaś rosło i nabierało mocy, napełniając się mądrością, a łaska Boża spoczywała na Nim.</p>\n<p>Oto słowo Pańskie.</p>\n",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "Czytania, psalm i Ewangelia na Święto Świętej Rodziny: Jezusa, Maryi i Józefa — 27 grudnia 2026.",
+   "protected": false
+  },
+  "author": 1,
+  "featured_media": 415,
+  "comment_status": "closed",
+  "ping_status": "closed",
+  "template": "",
+  "format": "standard",
+  "meta": {},
+  "categories": [
+   11
+  ],
+  "tags": [],
+  "class_list": [],
+  "_links": {},
+  "sticky": false
  }
 ]

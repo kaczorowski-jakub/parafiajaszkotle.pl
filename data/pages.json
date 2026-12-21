@@ -1008,5 +1008,207 @@
         }
       ]
     }
+  },
+  {
+    "id": 9008,
+    "date": "2026-12-14T12:30:00",
+    "date_gmt": "2026-12-14T11:30:00",
+    "guid": {
+      "rendered": "https://parafiajaszkotle.pl/?page_id=9008"
+    },
+    "modified": "2026-12-14T12:30:00",
+    "modified_gmt": "2026-12-14T11:30:00",
+    "slug": "padre-pio-prayer-group",
+    "status": "publish",
+    "type": "page",
+    "link": "https://parafiajaszkotle.pl/?page_id=9008",
+    "title": {
+      "rendered": "Grupa modlitwy św. Ojca Pio"
+    },
+    "content": {
+      "rendered": "\n<p>Wkrótce pojawią się tu informacje o grupie.</p>\n<div class=\"gallery-links\"><a href=\"https://parafiajaszkotle.pl/?page_id=9009\">Galeria grupy modlitwy św. Ojca Pio<span>Zobacz zdjęcia z życia grupy →</span></a></div>\n",
+      "protected": false
+    },
+    "excerpt": {
+      "rendered": "Grupa modlitwy św. Ojca Pio przy parafii w Jaszkotlu.",
+      "protected": false
+    },
+    "author": 1,
+    "featured_media": 0,
+    "parent": 0,
+    "menu_order": 0,
+    "comment_status": "closed",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "ngg_post_thumbnail": 0,
+      "footnotes": ""
+    },
+    "class_list": [
+      "post-9008",
+      "page",
+      "type-page",
+      "status-publish",
+      "hentry"
+    ],
+    "_links": {
+      "self": [
+        {
+          "href": "https://parafiajaszkotle.pl/index.php?rest_route=/wp/v2/pages/1390",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://parafiajaszkotle.pl/index.php?rest_route=/wp/v2/pages"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://parafiajaszkotle.pl/index.php?rest_route=/wp/v2/types/page"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "https://parafiajaszkotle.pl/index.php?rest_route=/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "https://parafiajaszkotle.pl/index.php?rest_route=%2Fwp%2Fv2%2Fcomments&post=1390"
+        }
+      ],
+      "version-history": [
+        {
+          "count": 5,
+          "href": "https://parafiajaszkotle.pl/index.php?rest_route=/wp/v2/pages/1390/revisions"
+        }
+      ],
+      "predecessor-version": [
+        {
+          "id": 1372,
+          "href": "https://parafiajaszkotle.pl/index.php?rest_route=/wp/v2/pages/1390/revisions/1372"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://parafiajaszkotle.pl/index.php?rest_route=%2Fwp%2Fv2%2Fmedia&parent=1390"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 9009,
+    "date": "2026-12-14T12:30:00",
+    "date_gmt": "2026-12-14T11:30:00",
+    "guid": {
+      "rendered": "https://parafiajaszkotle.pl/?page_id=9009"
+    },
+    "modified": "2026-12-14T12:30:00",
+    "modified_gmt": "2026-12-14T11:30:00",
+    "slug": "padre-pio-prayer-group-gallery",
+    "status": "publish",
+    "type": "page",
+    "link": "https://parafiajaszkotle.pl/?page_id=9009",
+    "title": {
+      "rendered": "Galeria – Grupa modlitwy św. Ojca Pio"
+    },
+    "content": {
+      "rendered": "\nngg_shortcode_0_placeholder\n",
+      "protected": false
+    },
+    "excerpt": {
+      "rendered": "Zdjęcia grupy modlitwy św. Ojca Pio.",
+      "protected": false
+    },
+    "author": 1,
+    "featured_media": 0,
+    "parent": 0,
+    "menu_order": 0,
+    "comment_status": "closed",
+    "ping_status": "closed",
+    "template": "",
+    "meta": {
+      "ngg_post_thumbnail": 0,
+      "footnotes": ""
+    },
+    "class_list": [
+      "post-9009",
+      "page",
+      "type-page",
+      "status-publish",
+      "hentry"
+    ],
+    "_links": {
+      "self": [
+        {
+          "href": "https://parafiajaszkotle.pl/index.php?rest_route=/wp/v2/pages/1390",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://parafiajaszkotle.pl/index.php?rest_route=/wp/v2/pages"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://parafiajaszkotle.pl/index.php?rest_route=/wp/v2/types/page"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "https://parafiajaszkotle.pl/index.php?rest_route=/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "https://parafiajaszkotle.pl/index.php?rest_route=%2Fwp%2Fv2%2Fcomments&post=1390"
+        }
+      ],
+      "version-history": [
+        {
+          "count": 5,
+          "href": "https://parafiajaszkotle.pl/index.php?rest_route=/wp/v2/pages/1390/revisions"
+        }
+      ],
+      "predecessor-version": [
+        {
+          "id": 1372,
+          "href": "https://parafiajaszkotle.pl/index.php?rest_route=/wp/v2/pages/1390/revisions/1372"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://parafiajaszkotle.pl/index.php?rest_route=%2Fwp%2Fv2%2Fmedia&parent=1390"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
   }
 ]

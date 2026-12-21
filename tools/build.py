@@ -15,6 +15,9 @@ SUNDAY_WORD_PATH = 'posts/sunday-word.html'
 SLOWO_CAT = 11
 KEEP_CATEGORIES = {9, 10}  # Kuria i Dokumenty zostają zawsze
 SKIP_PAGES = {1064}
+PIO_GROUP_PAGE_ID = 9008
+# Albumy galerii przypisane do podstron grup; nie trafiaja do glownej galerii ani do stopki.
+GROUP_GALLERIES = {9009: 9008}  # album -> strona grupy
 
 def load(name):
     return json.loads((ROOT / 'data' / f'{name}.json').read_text())
@@ -528,6 +531,14 @@ def write_article(item, path, ispost, neighbors_source):
     if (not ispost) and item['id'] in {1093, 1192, 1354, 1390}:
         back = f'<p class="back-link"><a href="{prefix+gallery_index}">← Wróć do galerii</a></p>'
         crumb_mid = f' <a href="{prefix+gallery_index}">Galeria</a> /'
+    elif (not ispost) and item['id'] in GROUP_GALLERIES:
+        owner = GROUP_GALLERIES[item['id']]
+        owner_title = html.unescape(PAGE[owner]['title']['rendered'])
+        back = f'<p class="back-link"><a href="{prefix+PATHS[owner]}">← Wróć do strony: {esc(owner_title)}</a></p>'
+        crumb_mid = f' <a href="{prefix+GROUPS_PAGE}">Grupy i Wspólnoty</a> / <a href="{prefix+PATHS[owner]}">{esc(owner_title)}</a> /'
+    elif (not ispost) and item['id'] == PIO_GROUP_PAGE_ID:
+        back = f'<p class="back-link"><a href="{prefix+GROUPS_PAGE}">← Wróć do grup i wspólnot</a></p>'
+        crumb_mid = f' <a href="{prefix+GROUPS_PAGE}">Grupy i Wspólnoty</a> /'
     else:
         back = f'<p class="back-link"><a href="{prefix}index.html">← Wróć do aktualności</a></p>'
         crumb_mid = ''
@@ -649,15 +660,19 @@ def main():
     path = GROUPS_PAGE
     prefix = prefix_for(path)
     groups = [
-        {'title': 'Grupa modlitwy św. Ojca Pio', 'img': 'assets/img/communities/padre-pio.jpg', 'alt': 'Święty Ojciec Pio'},
+        {'title': 'Grupa modlitwy św. Ojca Pio', 'img': 'assets/img/communities/padre-pio.jpg', 'alt': 'Święty Ojciec Pio', 'page': PIO_GROUP_PAGE_ID},
         {'title': 'Żywy Różaniec', 'img': 'assets/img/communities/living-rosary.jpg', 'alt': 'Różaniec'},
     ]
-    tiles = ''.join(
-        f'<div class="gallery-tile community-tile">'
-        f'<img src="{prefix+g["img"]}" alt="{esc(g["alt"])}" loading="lazy" width="480" height="360">'
-        f'<span class="gallery-tile-meta"><strong>{esc(g["title"])}</strong>'
-        f'<small class="coming-soon">Strona w budowie</small></span></div>'
-        for g in groups)
+    def _group_tile(g):
+        img = f'<img src="{prefix+g["img"]}" alt="{esc(g["alt"])}" loading="lazy" width="480" height="360">'
+        if g.get('page') in PATHS_LIVE:
+            return (f'<a class="gallery-tile community-tile community-tile-link" href="{prefix+PATHS_LIVE[g["page"]]}">'
+                    f'{img}<span class="gallery-tile-meta"><strong>{esc(g["title"])}</strong>'
+                    f'<small>Zobacz stronę grupy</small></span></a>')
+        return (f'<div class="gallery-tile community-tile">'
+                f'{img}<span class="gallery-tile-meta"><strong>{esc(g["title"])}</strong>'
+                f'<small class="coming-soon">Strona w budowie</small></span></div>')
+    tiles = ''.join(_group_tile(g) for g in groups)
     body = (
         f'<div class="wrap breadcrumb"><a href="{prefix}index.html">Strona główna</a> / <span>Grupy i Wspólnoty</span></div>'
         f'<div class="wrap main-grid article-grid"><article class="article">'
