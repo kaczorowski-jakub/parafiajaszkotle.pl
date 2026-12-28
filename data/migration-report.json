@@ -1,17 +1,18 @@
 {
-  "posts": 120,
+  "posts": 124,
   "archived": 171,
-  "pages": 12,
+  "pages": 13,
   "categories": 6,
   "gallery_images": {
     "1354": 8,
     "1192": 6,
     "1093": 14,
     "1390": 6,
-    "9009": 7
+    "9009": 7,
+    "9021": 4
   },
-  "local_assets": 284,
+  "local_assets": 292,
   "redirects": 526,
   "source": "https://parafiajaszkotle.pl",
-  "generated_at": "2026-12-21T09:37:33.922920+01:00"
+  "generated_at": "2026-12-28T13:52:09.383028+01:00"
 }

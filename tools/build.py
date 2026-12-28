@@ -313,7 +313,7 @@ def content(item, prefix):
         church_grid = ('<div class="photo-grid">' + ''.join(church_imgs) + '</div>') if church_imgs else '<p>Brak lokalnych zdjęć kościoła.</p>'
         years = ''.join(
             f'<details class="gallery-year" data-year="{y}"' + (' open' if y == str(datetime.now().year) else '') + f'><summary>{y}</summary><div class="gallery-tiles">' + ''.join(tile(i) for i in ids) + '</div></details>'
-            for y, ids in [('2026', [1390, 1354, 1192]), ('2025', [1093])]
+            for y, ids in [('2026', [9021, 1390, 1354, 1192]), ('2025', [1093])]
         )
         return '<section class="gallery-index"><h2>Wydarzenia</h2>' + years + '<h2>Kościół</h2><p>Zdjęcia kościoła parafialnego w Jaszkotlu.</p>' + church_grid + '</section>'
     return str(soup)
@@ -331,7 +331,7 @@ def shell(title, body, path, description='', home=False):
     icon = ASSETS[BASE + '/wp-content/uploads/2024/07/cropped-church-1-32x32.jpg']
     desc = description or 'Aktualności, ogłoszenia i intencje mszalne. Informacje o życiu parafii w Jaszkotlu.'
     year = datetime.now().year
-    footer_events = ''.join(f'<a href="{prefix+PATHS[i]}">{esc(html.unescape(PAGE[i]["title"]["rendered"]))}</a>' for i in [1390, 1354, 1192, 1093])
+    footer_events = ''.join(f'<a href="{prefix+PATHS[i]}">{esc(html.unescape(PAGE[i]["title"]["rendered"]))}</a>' for i in [9021, 1390, 1354, 1192, 1093])
     return (
         '<!doctype html>\n'
         f'<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{esc(title)} — Parafia Jaszkotle</title>'
@@ -528,7 +528,7 @@ def write_article(item, path, ispost, neighbors_source):
                 neighbors.append(f'<a href="{prefix+PATHS[n["id"]]}"><span>{label}</span>{esc(html.unescape(n["title"]["rendered"]))}</a>')
         related = '<nav class="article-neighbors" aria-label="Sąsiednie wpisy">' + ''.join(neighbors) + '</nav>'
     gallery_index = PATHS[1061]
-    if (not ispost) and item['id'] in {1093, 1192, 1354, 1390}:
+    if (not ispost) and item['id'] in {1093, 1192, 1354, 1390, 9021}:
         back = f'<p class="back-link"><a href="{prefix+gallery_index}">← Wróć do galerii</a></p>'
         crumb_mid = f' <a href="{prefix+gallery_index}">Galeria</a> /'
     elif (not ispost) and item['id'] in GROUP_GALLERIES:

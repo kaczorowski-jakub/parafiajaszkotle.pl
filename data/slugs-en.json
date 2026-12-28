@@ -19,7 +19,8 @@
     "1354": "all-saints-2026",
     "1390": "st-nicholas-2026",
     "9008": "padre-pio-prayer-group",
-    "9009": "padre-pio-prayer-group-gallery"
+    "9009": "padre-pio-prayer-group-gallery",
+    "9021": "christmas-2026"
   },
   "posts": {
     "1": "hello-world",
@@ -54,6 +55,7 @@
     "1340": "all-saints",
     "1379": "national-independence-day-2026",
     "1384": "advent-retreat-2026",
-    "1389": "st-nicholas-2026"
+    "1389": "st-nicholas-2026",
+    "9020": "christmas-2026"
   }
 }

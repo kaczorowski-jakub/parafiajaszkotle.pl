@@ -4,8 +4,16 @@ DirectoryIndex index.html
 RewriteEngine On
 
 # Dawne adresy WordPressa ?p=, ?page_id=, ?cat=
-RewriteCond %{QUERY_STRING} (^|&)p=9010(&|$)
+RewriteCond %{QUERY_STRING} (^|&)p=9011(&|$)
 RewriteRule ^(?:index\.php)?$ posts/sunday-word.html [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (^|&)p=9023(&|$)
+RewriteRule ^(?:index\.php)?$ posts/0294-christmas-visits-02-03-01-2027.html [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (^|&)p=9020(&|$)
+RewriteRule ^(?:index\.php)?$ posts/0293-christmas-2026.html [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (^|&)p=1397(&|$)
+RewriteRule ^(?:index\.php)?$ posts/0292-announcements-28-12-2026-3-01-2027.html [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (^|&)p=1396(&|$)
+RewriteRule ^(?:index\.php)?$ posts/0291-mass-intentions-28-12-2026-3-01-2027.html [R=301,L,NE,QSD]
 RewriteCond %{QUERY_STRING} (^|&)p=1395(&|$)
 RewriteRule ^(?:index\.php)?$ posts/0290-announcements-21-27-12-2026.html [R=301,L,NE,QSD]
 RewriteCond %{QUERY_STRING} (^|&)p=1394(&|$)
@@ -608,6 +616,8 @@ RewriteCond %{QUERY_STRING} (^|&)page_id=9008(&|$)
 RewriteRule ^(?:index\.php)?$ pages/9008-padre-pio-prayer-group.html [R=301,L,NE,QSD]
 RewriteCond %{QUERY_STRING} (^|&)page_id=9009(&|$)
 RewriteRule ^(?:index\.php)?$ pages/9009-padre-pio-prayer-group-gallery.html [R=301,L,NE,QSD]
+RewriteCond %{QUERY_STRING} (^|&)page_id=9021(&|$)
+RewriteRule ^(?:index\.php)?$ pages/9021-christmas-2026.html [R=301,L,NE,QSD]
 RewriteCond %{QUERY_STRING} (^|&)cat=1(&|$)
 RewriteRule ^(?:index\.php)?$ categories/news.html [R=301,L,NE,QSD]
 RewriteCond %{QUERY_STRING} (^|&)cat=6(&|$)

@@ -14681,5 +14681,58 @@
   "filesize": 451395,
   "post": 1389,
   "_links": {}
+ },
+ {
+  "id": 9022,
+  "date": "2026-12-28T12:00:00",
+  "date_gmt": "2026-12-28T11:00:00",
+  "guid": {
+   "rendered": "https://parafiajaszkotle.pl/wp-content/gallery/christmas-2026/christmas-2026-01.jpg"
+  },
+  "modified": "2026-12-28T12:00:00",
+  "modified_gmt": "2026-12-28T11:00:00",
+  "slug": "christmas-2026-01",
+  "status": "inherit",
+  "type": "attachment",
+  "link": "https://parafiajaszkotle.pl/?attachment_id=9022",
+  "title": {
+   "rendered": "christmas-2026-01"
+  },
+  "author": 1,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "closed",
+  "template": "",
+  "meta": {
+   "ngg_post_thumbnail": 0
+  },
+  "class_list": [
+   "post-9022",
+   "attachment",
+   "type-attachment",
+   "status-inherit",
+   "hentry"
+  ],
+  "description": {
+   "rendered": ""
+  },
+  "caption": {
+   "rendered": ""
+  },
+  "alt_text": "Szopka pod ołtarzem głównym, między rozświetlonymi choinkami",
+  "media_type": "image",
+  "mime_type": "image/jpeg",
+  "media_details": {
+   "width": 1350,
+   "height": 1800,
+   "file": "christmas-2026/christmas-2026-01.jpg",
+   "filesize": 621849,
+   "sizes": {}
+  },
+  "source_url": "https://parafiajaszkotle.pl/wp-content/gallery/christmas-2026/christmas-2026-01.jpg",
+  "filename": "christmas-2026-01.jpg",
+  "filesize": 621849,
+  "post": 9020,
+  "_links": {}
  }
 ]
